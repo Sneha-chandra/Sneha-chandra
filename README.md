@@ -1,143 +1,64 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Sneha Chandra</h1>
+<h3 align="center">Full Stack Developer | Digital Twin Enthusiast</h3>
 
-<img width="100%" height="300" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Sneha%20Chandra&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Digital%20Twin%20Intern&descAlignY=60&descSize=20" />
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=Sneha-chandra">
+    <img src="https://komarev.com/ghpvc/?username=Sneha-chandra&label=Profile%20views&color=00FFFF&style=flat-square" alt="Sneha-chandra's profile views" />
+  </a>
+</p>
 
-</div>
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
-## 🧑‍💻 About Me
+## 📌 About Me
+- Computer Science student pursuing excellence in software development
+- Currently working as **Digital Twin Intern** at **Open Health Systems Laboratory (OHSL), Noida, India**, where I lead a 21-member team to develop a Digital Twin Sandbox using Ubuntu and Unity for research and development
+- Passionate about building innovative software solutions and exploring emerging technologies
 
-<img align="right" height="150" src="https://octodex.github.com/images/daftpunktocat-thomas.gif"  />
+## 🧠 My Focus Areas
+- Full Stack Development, Digital Twin Technology, Machine Learning, AI, Cloud Computing
 
-Passionate developer building amazing software
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sneha-chandra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Sneha-chandra's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=Sneha-chandra&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Sneha-chandra's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sneha-chandra&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Sneha Chandra's GitHub Trophies" />
+</p>
 
-Currently working as **Digital Twin Intern** at **Open Health Systems Laboratory (OHSL), Noida, India**, where I focus on Led a 21-member team to develop a Digital Twin Sandbox using Ubuntu and Unity, delivering research a...
-
-<div align="left">
-  <img src="https://visitor-badge.glitch.me/badge?page_id=Sneha-chandra.Sneha-chandra" />
-</div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sneha-chandra&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha-chandra&layout=compact&langs_count=8&theme=radical"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sneha-chandra&theme=radical" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sneha-chandra&theme=react-dark&hide_border=true" />
-</div>
-
-## 🛠️ Technology Arsenal
-
-<div align="center">
+## 🛠️ Languages & Tools
 
 ### Programming Languages
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <img src="https://skillicons.dev/icons?i=jupyternotebook" height="40" alt="Jupyter Notebook logo" />
-  <img src="https://skillicons.dev/icons?i=shaderlab" height="40" alt="ShaderLab logo" />
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python logo" />
-</div>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /></p>
 
-</div>
+### Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🚀 Featured Projects
+### Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original.svg" alt=".NET" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
+### Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /></p>
 
-<div style="display: flex; gap: 20px; margin-bottom: 20px;">
-  <a href="https://github.com/Sneha-chandra/Ethereal-Getaways">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=Ethereal-Getaways&theme=radical" />
-  </a>
-  <a href="https://github.com/Sneha-chandra/Art-Gallery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=Art-Gallery&theme=radical" />
-  </a>
-</div>
+### DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/unity/unity-icon.svg" alt="Unity" width="48" height="48" style="margin: 4px;" /></p>
 
-<div style="display: flex; gap: 20px; margin-bottom: 20px;">
-  <a href="https://github.com/Sneha-chandra/pair-extraordinaire-ultra-1764482846793">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=pair-extraordinaire-ultra-1764482846793&theme=radical" />
-  </a>
-  <a href="https://github.com/Sneha-chandra/data-science-ipython-notebooks">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=data-science-ipython-notebooks&theme=radical" />
-  </a>
-</div>
+### Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
 
-<div style="display: flex; gap: 20px; margin-bottom: 20px;">
-  <a href="https://github.com/Sneha-chandra/brain-mapping-eeg-classification">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=brain-mapping-eeg-classification&theme=radical" />
-  </a>
-  <a href="https://github.com/Sneha-chandra/quickdraw-ultra-1764482819472">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sneha-chandra&repo=quickdraw-ultra-1764482819472&theme=radical" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha-chandra&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
+</p>
 
-</div>
-
-## 💼 Professional Journey
-
-<details>
-<summary>📈 Career Timeline</summary>
-
-### 1. Digital Twin Intern @ Open Health Systems Laboratory (OHSL), Noida, India
-**May 2025-Jul 2025**
-
-Led a 21-member team to develop a Digital Twin Sandbox using Ubuntu and Unity, delivering research and business development report.
-
----
-
-### 2. Web Development Intern @ Bharat Coking Coal Limited (BCCL), Dhanbad, India
-**May 2024 - Jun 2024**
-
-Conducted research on 50+ websites to analyze best frontend practices and designed components for the BCCL website
-
----
-
-### 3. Marketing & Promotion Intern @ Curious Media, Noida, India
-**Sep 2023 Oct 2023**
-
-Managed 10+ YouTube influencers (1M+ followers) and researched 200 gaming influencers for Facebook Live, boosting engagement and reactions
-
----
-
-</details>
-
-## 🤝 Let's Connect & Collaborate
-
-<div align="center">
-
-<h3>💬 Ready to bring ideas to life? Let's chat!</h3>
-
-<a href="mailto:snehachandra042@gmail.com">
-          <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-        </a>
-  <a href="https://www.linkedin.com/in/sneha-chandra">
-          <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-        </a>
-  <a href="https://github.com/Sneha-chandra">
-          <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-        </a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🐍 Watch my commits get eaten!
+## 🔗 Connect with Me
+<p align="left"> <a href="https://www.linkedin.com/in/sneha-chandra" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Sneha Chandra's LinkedIn"/></a> <a href="mailto:snehachandra042@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Sneha Chandra's Email"/></a> <a href="https://sneha-chandra.me" target="_blank"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sneha-chandra/Sneha-chandra/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sneha-chandra/Sneha-chandra/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Sneha-chandra/Sneha-chandra/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
 
-<h3>💭 Random Dev Quote</h3>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
-
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
 </div>
