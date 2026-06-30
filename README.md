@@ -1,19 +1,21 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Sneha Chandra</h1>
-<h3 align="center">B.Tech CSE · TPM Intern @ NVIDIA · Digital Twin & Blockchain Enthusiast</h3>
+<h3 align="center">B.Tech CSE · Full Stack Developer · Digital Twin & Blockchain Enthusiast</h3>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Sneha-chandra">
     <img src="https://komarev.com/ghpvc/?username=Sneha-chandra&label=Profile%20views&color=00FFFF&style=flat-square" alt="profile views" />
   </a>
+  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-00FFFF?style=flat-square&logo=handshake&logoColor=black" alt="Open to Opportunities" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - B.Tech Computer Science student at **Amity University**, graduating 2025
-- **Technical Program Management Intern @ NVIDIA** — built the DB-Hub platform (KR1 schema audit across 80K+ databases, KR2 Datadog/Helios owner enrichment, KR3 FastAPI web platform); PLR cleared "Good to Go" by IT-SPEED leadership
+- Previously **TPM Intern @ NVIDIA** — built DB-Hub platform: audited 80K+ databases, built owner enrichment pipeline and FastAPI web UI; PLR cleared "Good to Go" by IT-SPEED leadership
 - Previously **Digital Twin Intern @ OHSL** — led a 21-member team building a Digital Twin Sandbox using Ubuntu, Unity, and VMware vSphere
 - Passionate about blockchain, IoT, distributed systems, and full-stack development
+- **Actively looking for new opportunities** — open to full-time roles and internships in software engineering, TPM, and product
 
 ## 🧠 My Focus Areas
 Full Stack Development · Digital Twin Technology · Blockchain & Smart Contracts · IoT Systems · Technical Program Management · Machine Learning · Cloud & DevOps
