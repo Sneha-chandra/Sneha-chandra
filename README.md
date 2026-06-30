@@ -83,6 +83,14 @@
 | [github-stats-dashboard](https://github.com/Sneha-chandra/github-stats-dashboard) | Personal GitHub analytics dashboard — commit trends, language breakdown, activity heatmap | Python · FastAPI · Chart.js · GitHub API |
 | [ctf-writeups](https://github.com/Sneha-chandra/ctf-writeups) | CTF challenge writeups — web exploitation, crypto, forensics, reverse engineering | Python · Bash · pwntools |
 
+
+### 🎮 Browser Games *(click to play!)*
+| Game | Play | Description |
+|---|---|---|
+| 🐍 Snake | [**Play Now**](https://sneha-chandra.github.io/snake-game/) | Classic snake — keyboard + swipe, 3 difficulty levels, high score |
+| 🔢 2048 | [**Play Now**](https://sneha-chandra.github.io/2048-game/) | Sliding tile puzzle — join tiles to reach 2048, best score tracking |
+| 🃏 Memory Match | [**Play Now**](https://sneha-chandra.github.io/memory-match-game/) | Card flip game — 4×4 and 6×6 modes, timer and move counter |
+
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sneha-chandra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Sneha-chandra's GitHub Stats" width="49%" />
