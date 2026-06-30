@@ -12,21 +12,61 @@
 
 ## 📌 About Me
 - B.Tech Computer Science student at **Amity University**, graduating 2025
-- Previously **TPM Intern @ NVIDIA** — built DB-Hub platform: audited 80K+ databases, built owner enrichment pipeline and FastAPI web UI; PLR cleared "Good to Go" by IT-SPEED leadership
-- Previously **Digital Twin Intern @ OHSL** — led a 21-member team building a Digital Twin Sandbox using Ubuntu, Unity, and VMware vSphere
+- 6+ internships across tech, media, and enterprise domains
 - Passionate about blockchain, IoT, distributed systems, and full-stack development
 - **Actively looking for new opportunities** — open to full-time roles and internships in software engineering, TPM, and product
 
-## 🧠 My Focus Areas
-Full Stack Development · Digital Twin Technology · Blockchain & Smart Contracts · IoT Systems · Technical Program Management · Machine Learning · Cloud & DevOps
+## 💼 Experience
+
+### 🔵 NVIDIA — Technical Program Management Intern
+`Jan – Apr 2026`
+> Built the DB-Hub platform end-to-end: audited 80K+ databases across MySQL, MSSQL & MongoDB, built owner enrichment via Datadog & Helios APIs, and delivered a FastAPI web UI. PLR cleared "Good to Go" by IT-SPEED leadership.
+**Tools:** Python · FastAPI · SQLite · Datadog API · Helios API · Power BI · DBeaver · Jira
+
+---
+
+### 🟢 Open Health Systems Laboratory (OHSL) — Digital Twin Intern
+`May – July 2025`
+> Led a 21-member team to develop a Digital Twin Sandbox using VMware and Unity. Delivered a full report covering business models, security factors, and framework of the sandbox environment.
+**Tools:** VMware · Unity · Ubuntu · Python
+
+---
+
+### 🌐 Bharat Coking Coal Limited (BCCL) — Web Development Intern
+`May – June 2024`
+> Researched and analysed 50+ industrial websites to identify and design best UI/UX and frontend design practices for the BCCL website.
+**Tools:** HTML5 · CSS3 · JavaScript
+
+---
+
+### 📊 ESL Steel Limited — Information Technology Intern
+`June – July 2023`
+> Acquired foundational knowledge of SAP-ERP, firewall setup, and IT infrastructure in a steel plant. Developed two mini projects — a Calculator and a Student Database System.
+**Tools:** VB.NET · SQL · SAP-ERP
+
+---
+
+### 🎮 Curious Media — Marketing & Promotion Intern
+`Sep – Oct 2023`
+> Managed 10+ YouTube influencers (1M+ followers) and researched 200+ gaming influencers for Facebook Live campaigns, boosting engagement and reactions.
+**Tools:** Meta Suite · Social Media Analytics
+
+---
+
+### 🎯 Rusk Media — Discord & Gaming Community Coordinator
+`Mar – Jun 2023`
+> Managed Discord community growth by 70% and supervised Server Wars with 50+ participants across top 5 servers, overseeing teams and leaderboard operations.
+**Tools:** Discord · OBS Studio
+
+---
 
 ## 🚀 Projects
 
 ### 🔧 Internship & Work
 | Project | Description | Stack |
 |---|---|---|
-| [nvidia-db-hub-journey](https://github.com/Sneha-chandra/nvidia-db-hub-journey) | NVIDIA TPM Internship — DB-Hub platform: 80K+ databases audited, owner enrichment, FastAPI web UI | Python · FastAPI · SQLite · Datadog API · Power BI |
-| [digital-twin-sandbox](https://github.com/Sneha-chandra/digital-twin-sandbox) | OHSL internship — Digital Twin framework: sensor simulation, anomaly detection, live dashboard | Python · FastAPI · Chart.js · VMware vSphere |
+| [nvidia-db-hub-journey](https://github.com/Sneha-chandra/nvidia-db-hub-journey) | NVIDIA TPM Internship — DB-Hub platform: 80K+ databases audited, owner enrichment, FastAPI web UI | Python · FastAPI · SQLite · Datadog API |
+| [digital-twin-sandbox](https://github.com/Sneha-chandra/digital-twin-sandbox) | OHSL internship — Digital Twin framework: sensor simulation, anomaly detection, live dashboard | Python · FastAPI · Chart.js · VMware |
 
 ### 🎓 Academic Projects
 | Project | Description | Stack |
@@ -55,29 +95,68 @@ Full Stack Development · Digital Twin Technology · Blockchain & Smart Contract
 ## 🛠️ Languages & Tools
 
 ### Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt="VB.NET" width="48" height="48" style="margin: 4px;" />
+</p>
 
 ### Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
+</p>
 
 ### Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original.svg" alt=".NET" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original.svg" alt=".NET" width="48" height="48" style="margin: 4px;" />
+</p>
 
 ### Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="MSSQL" width="48" height="48" style="margin: 4px;" />
+</p>
 
-### DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/unity/unity-icon.svg" alt="Unity" width="48" height="48" style="margin: 4px;" /></p>
+### DevOps, Cloud & Simulation
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/unity/unity-icon.svg" alt="Unity" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/vmware/vmware-icon.svg" alt="VMware" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" width="48" height="48" style="margin: 4px;" />
+</p>
 
-### Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
+### Tools & Platforms
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/obsproject/obsproject-icon.svg" alt="OBS Studio" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/discordapp/discordapp-icon.svg" alt="Discord" width="48" height="48" style="margin: 4px;" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha-chandra&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
 </p>
 
 ## 🔗 Connect with Me
-<p align="left"> <a href="https://www.linkedin.com/in/sneha-chandra" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Sneha Chandra's LinkedIn"/></a> <a href="mailto:snehachandra042@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Sneha Chandra's Email"/></a> <a href="https://sneha-chandra.me" target="_blank"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a></p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/sneha-chandra" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="LinkedIn"/></a>
+  <a href="mailto:snehachandra042@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Email"/></a>
+  <a href="https://sneha-chandra.me" target="_blank"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Website"/></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
