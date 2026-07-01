@@ -62,6 +62,14 @@
 
 ## 🚀 Projects
 
+
+### 🤖 AI · ML · Full Stack Web Apps
+| Project | Live Demo | Description | Stack |
+|---|---|---|---|
+| [devpulse-ai](https://github.com/Sneha-chandra/devpulse-ai) | [**▶ Live**](https://sneha-chandra.github.io/devpulse-ai/) | AI sprint intelligence — auto-generates standups, detects blockers, tracks velocity, chat Q&A | Python · FastAPI · Chart.js · NLP |
+| [documind](https://github.com/Sneha-chandra/documind) | [**▶ Live**](https://sneha-chandra.github.io/documind/) | AI document intelligence — instant summary, topic extraction, sentiment analysis, Q&A | NLP · RAG · JavaScript · Full Stack |
+| [skillgraph](https://github.com/Sneha-chandra/skillgraph) | [**▶ Live**](https://sneha-chandra.github.io/skillgraph/) | AI career intelligence — skill gap analysis, radar chart, personalized learning roadmap | ML · Chart.js · Full Stack |
+
 ### 🔧 Internship & Work
 | Project | Description | Stack |
 |---|---|---|
