@@ -1,185 +1,201 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Sneha Chandra</h1>
-<h3 align="center">B.Tech CSE · Full Stack Developer · Digital Twin & Blockchain Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Sneha-chandra">
-    <img src="https://komarev.com/ghpvc/?username=Sneha-chandra&label=Profile%20views&color=00FFFF&style=flat-square" alt="profile views" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-00FFFF?style=flat-square&logo=handshake&logoColor=black" alt="Open to Opportunities" />
-</p>
+<h1>Sneha Chandra</h1>
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+<a href="https://github.com/Sneha-chandra">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=76B900&center=true&vCenter=true&width=480&lines=Technical+Program+Manager;Full+Stack+Developer;Blockchain+%26+IoT+Researcher;Previously+%40+NVIDIA;Open+to+Opportunities" alt="Typing SVG" />
+</a>
 
-## 📌 About Me
-- B.Tech Computer Science student at **Amity University**, graduating 2025
-- 6+ internships across tech, media, and enterprise domains
-- Passionate about blockchain, IoT, distributed systems, and full-stack development
-- **Actively looking for new opportunities** — open to full-time roles and internships in software engineering, TPM, and product
+<br/><br/>
 
-## 💼 Experience
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sneha%20Chandra-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sneha-chandra)
+[![Email](https://img.shields.io/badge/Email-snehachandra042%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:snehachandra042@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sneha--chandra.me-111?style=flat-square&logo=firefox&logoColor=white)](https://sneha-chandra.me)
+[![Views](https://komarev.com/ghpvc/?username=Sneha-chandra&label=Profile+Views&color=76B900&style=flat-square)](https://github.com/Sneha-chandra)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-TPM%20%7C%20SWE%20%7C%20Product-76B900?style=flat-square)](https://www.linkedin.com/in/sneha-chandra)
 
-### 🔵 NVIDIA — Technical Program Management Intern
-`Jan – Apr 2026`
-> Built the DB-Hub platform end-to-end: audited 80K+ databases across MySQL, MSSQL & MongoDB, built owner enrichment via Datadog & Helios APIs, and delivered a FastAPI web UI. PLR cleared "Good to Go" by IT-SPEED leadership.
-**Tools:** Python · FastAPI · SQLite · Datadog API · Helios API · Power BI · DBeaver · Jira
+</div>
 
 ---
 
-### 🟢 Open Health Systems Laboratory (OHSL) — Digital Twin Intern
-`May – July 2025`
-> Led a 21-member team to develop a Digital Twin Sandbox using VMware and Unity. Delivered a full report covering business models, security factors, and framework of the sandbox environment.
-**Tools:** VMware · Unity · Ubuntu · Python
+<table>
+<tr>
+<td width="52%" valign="top">
+
+### About me
+
+- 🎓 B.Tech Computer Science — **Amity University** (2025)
+- 🔵 Previously TPM Intern @ **NVIDIA** (Jan–Apr 2026)
+- 🏥 Previously Digital Twin Intern @ **OHSL** (May–Jul 2025)
+- 🔬 Published researcher — ransomware detection, **Springer Nature / SCOPUS**
+- 🏆 IET Chapter President, Amity University
+- 🥇 CTF champion — 1st Place at **Capture the Ops '24** & **PATN '24**
+- 🌐 Actively seeking: **TPM · Software Engineering · Product** roles
+
+</td>
+<td width="48%" valign="top">
+
+```bash
+$ whoami
+  sneha-chandra
+
+$ cat skills.txt
+  › Program delivery & cross-team coordination
+  › Distributed systems & blockchain
+  › Full-stack web applications
+  › Digital twin & IoT simulation
+  › Database auditing & API integration
+
+$ echo $STATUS
+  Open to opportunities
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🌐 Bharat Coking Coal Limited (BCCL) — Web Development Intern
-`May – June 2024`
-> Researched and analysed 50+ industrial websites to identify and design best UI/UX and frontend design practices for the BCCL website.
-**Tools:** HTML5 · CSS3 · JavaScript
+## Experience
 
----
+<table>
+<tr>
+<td width="6" style="background:#76B900"></td>
+<td>
 
-### 📊 ESL Steel Limited — Information Technology Intern
-`June – July 2023`
-> Acquired foundational knowledge of SAP-ERP, firewall setup, and IT infrastructure in a steel plant. Developed two mini projects — a Calculator and a Student Database System.
-**Tools:** VB.NET · SQL · SAP-ERP
+### 🔵 NVIDIA &nbsp;—&nbsp; Technical Program Manager Intern
+**Jan – Apr 2026** &nbsp;·&nbsp; *Hyderabad, India*
 
----
+Built the **DB-Hub** database intelligence platform end-to-end across NVIDIA's infrastructure:
 
-### 🎮 Curious Media — Marketing & Promotion Intern
-`Sep – Oct 2023`
-> Managed 10+ YouTube influencers (1M+ followers) and researched 200+ gaming influencers for Facebook Live campaigns, boosting engagement and reactions.
-**Tools:** Meta Suite · Social Media Analytics
+- Audited and catalogued **80,000+ databases** across MySQL, MSSQL, and MongoDB
+- Engineered an owner-enrichment pipeline using **Datadog & Helios APIs** to map DB ownership to active personnel
+- Delivered a **FastAPI web UI** for cross-team database discovery, filtering, and audit reporting
+- Project cleared PLR review — **"Good to Go"** status by IT-SPEED leadership
 
----
+`Python` `FastAPI` `SQLite` `Datadog API` `Helios API` `Power BI` `DBeaver` `Jira`
 
-### 🎯 Rusk Media — Discord & Gaming Community Coordinator
-`Mar – Jun 2023`
-> Managed Discord community growth by 70% and supervised Server Wars with 50+ participants across top 5 servers, overseeing teams and leaderboard operations.
-**Tools:** Discord · OBS Studio
+</td>
+</tr>
+</table>
 
----
+<br/>
 
-## 🚀 Projects
-
-
-### 🤖 AI · ML · Full Stack Web Apps
-| Project | Live Demo | Description | Stack |
+| Company | Role | Period | Key Work |
 |---|---|---|---|
-| [devpulse-ai](https://github.com/Sneha-chandra/devpulse-ai) | [**▶ Live**](https://sneha-chandra.github.io/devpulse-ai/) | AI sprint intelligence — auto-generates standups, detects blockers, tracks velocity, chat Q&A | Python · FastAPI · Chart.js · NLP |
-| [documind](https://github.com/Sneha-chandra/documind) | [**▶ Live**](https://sneha-chandra.github.io/documind/) | AI document intelligence — instant summary, topic extraction, sentiment analysis, Q&A | NLP · RAG · JavaScript · Full Stack |
-| [skillgraph](https://github.com/Sneha-chandra/skillgraph) | [**▶ Live**](https://sneha-chandra.github.io/skillgraph/) | AI career intelligence — skill gap analysis, radar chart, personalized learning roadmap | ML · Chart.js · Full Stack |
+| **OHSL** | Digital Twin Intern | May–Jul 2025 | Led 21-member team to build Digital Twin Sandbox using VMware + Unity; delivered security & business model report |
+| **BCCL** | Web Development Intern | May–Jun 2024 | Analysed 50+ industrial websites to define UI/UX best practices for enterprise frontend redesign |
+| **ESL Steel** | IT Intern | Jun–Jul 2023 | SAP-ERP, firewall setup, IT infrastructure; built Calculator & Student DB System in VB.NET |
+| **Curious Media** | Marketing Intern | Sep–Oct 2023 | Managed 10+ YouTube influencers (1M+ followers) for Facebook Live campaigns |
+| **Rusk Media** | Community Coordinator | Mar–Jun 2023 | Grew Discord server 70%; ran Server Wars across 50+ participants |
 
-### 🔧 Internship & Work
-| Project | Description | Stack |
+---
+
+## Projects
+
+### 🧠 AI / ML / Full Stack
+
+| Project | Demo | What it does |
 |---|---|---|
-| [nvidia-db-hub-journey](https://github.com/Sneha-chandra/nvidia-db-hub-journey) | NVIDIA TPM Internship — DB-Hub platform: 80K+ databases audited, owner enrichment, FastAPI web UI | Python · FastAPI · SQLite · Datadog API |
-| [digital-twin-sandbox](https://github.com/Sneha-chandra/digital-twin-sandbox) | OHSL internship — Digital Twin framework: sensor simulation, anomaly detection, live dashboard | Python · FastAPI · Chart.js · VMware |
+| [**DevPulse AI**](https://github.com/Sneha-chandra/devpulse-ai) | [▶ Live](https://sneha-chandra.github.io/devpulse-ai/) | Sprint intelligence dashboard — auto-generates standups, tracks velocity, burndown charts, AI chat |
+| [**DocuMind**](https://github.com/Sneha-chandra/documind) | [▶ Live](https://sneha-chandra.github.io/documind/) | In-browser document AI — TF-IDF, TextRank, NER, sentiment analysis, Chart.js visualizations |
+| [**SkillGraph**](https://github.com/Sneha-chandra/skillgraph) | [▶ Live](https://sneha-chandra.github.io/skillgraph/) | Career gap analyzer — skill matrix vs role requirements, radar chart, 3-phase learning roadmap |
+| [**ArtVerse**](https://github.com/Sneha-chandra/virtual-art-gallery) | [▶ Live](https://sneha-chandra.github.io/virtual-art-gallery/) | Virtual AI art gallery — TTS narration, CSS 3D display, Canvas zoom, Web Audio ambient sound |
 
-### 🎓 Academic Projects
-| Project | Description | Stack |
+### 🏗 Internship & Work
+
+| Project | What it does |
+|---|---|
+| [**nvidia-db-hub-journey**](https://github.com/Sneha-chandra/nvidia-db-hub-journey) | NVIDIA TPM internship — DB-Hub platform: 80K+ databases audited, owner enrichment, FastAPI UI |
+| [**digital-twin-sandbox**](https://github.com/Sneha-chandra/digital-twin-sandbox) | OHSL internship — sensor simulation, anomaly detection, live monitoring dashboard |
+
+### 🎓 Academic / Research
+
+| Project | What it does |
+|---|---|
+| [**digital-twin-warehouse-blockchain**](https://github.com/Sneha-chandra/digital-twin-warehouse-blockchain) | B.Tech minor project — IoT + permissioned blockchain WMS; RAFT consensus, smart contracts, RFID sim, Docker |
+| [**supply-chain-eth**](https://github.com/Sneha-chandra/supply-chain-eth) | Supply chain transparency on Ethereum — smart contracts, IPFS, Flask API |
+
+### 🛠 Personal & Security
+
+| Project | What it does |
+|---|---|
+| [**mom-assist-lite**](https://github.com/Sneha-chandra/mom-assist-lite) | LLM-powered meeting assistant — auto-summary, action items, follow-up drafts |
+| [**ransomware-behavior-lab**](https://github.com/Sneha-chandra/ransomware-behavior-lab) | Behavioral anomaly detection — file entropy monitoring, process tracing, canary-file alerts |
+| [**db-inventory-cli**](https://github.com/Sneha-chandra/db-inventory-cli) | Multi-DB schema CLI — MySQL, MSSQL, MongoDB discovery and audit reports |
+| [**github-stats-dashboard**](https://github.com/Sneha-chandra/github-stats-dashboard) | Personal GitHub analytics — commit trends, language breakdown, activity heatmap |
+| [**ctf-writeups**](https://github.com/Sneha-chandra/ctf-writeups) | CTF challenge writeups — web exploitation, cryptography, forensics, OSINT |
+
+### 🎮 Browser Games
+
+| | Game | Play |
 |---|---|---|
-| [digital-twin-warehouse-blockchain](https://github.com/Sneha-chandra/digital-twin-warehouse-blockchain) | B.Tech Minor Project — Real-time warehouse management with IoT + permissioned blockchain; RAFT consensus, smart contracts, RFID simulation | Python · Flask · SQLite · MQTT · Docker |
-| [supply-chain-eth](https://github.com/Sneha-chandra/supply-chain-eth) | Supply chain transparency using Ethereum smart contracts and IPFS | Solidity · Web3.py · IPFS · Flask |
+| 🐍 | Snake — keyboard + swipe, 3 speeds, high score | [Play](https://sneha-chandra.github.io/snake-game/) |
+| 🔢 | 2048 — sliding tiles, keep-going mode, best score | [Play](https://sneha-chandra.github.io/2048-game/) |
+| 🃏 | Memory Match — 4×4 / 6×6 modes, timer, move counter | [Play](https://sneha-chandra.github.io/memory-match-game/) |
 
-### 🛠️ Personal & Exploration
-| Project | Description | Stack |
-|---|---|---|
-| [mom-assist-lite](https://github.com/Sneha-chandra/mom-assist-lite) | LLM-powered meeting assistant — summarization, action items, follow-up drafts | Python · FastAPI · Claude API |
-| [ransomware-behavior-lab](https://github.com/Sneha-chandra/ransomware-behavior-lab) | Behavioral anomaly detection lab — file entropy monitoring, process tracing, canary-file alerts | Python · psutil · watchdog |
-| [db-inventory-cli](https://github.com/Sneha-chandra/db-inventory-cli) | Multi-DB schema inventory CLI — MySQL, MSSQL, MongoDB discovery and audit reports | Python · Click · SQLAlchemy |
-| [github-stats-dashboard](https://github.com/Sneha-chandra/github-stats-dashboard) | Personal GitHub analytics dashboard — commit trends, language breakdown, activity heatmap | Python · FastAPI · Chart.js · GitHub API |
-| [ctf-writeups](https://github.com/Sneha-chandra/ctf-writeups) | CTF challenge writeups — web exploitation, crypto, forensics, reverse engineering | Python · Bash · pwntools |
+---
 
+## Tech Stack
 
-### 🎮 Browser Games *(click to play!)*
-| Game | Play | Description |
-|---|---|---|
-| 🐍 Snake | [**Play Now**](https://sneha-chandra.github.io/snake-game/) | Classic snake — keyboard + swipe, 3 difficulty levels, high score |
-| 🔢 2048 | [**Play Now**](https://sneha-chandra.github.io/2048-game/) | Sliding tile puzzle — join tiles to reach 2048, best score tracking |
-| 🃏 Memory Match | [**Play Now**](https://sneha-chandra.github.io/memory-match-game/) | Card flip game — 4×4 and 6×6 modes, timer and move counter |
+**Languages**
 
-## 📊 GitHub Stats & Trophies
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+
+**Web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data & Cloud**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Tools & PM**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sneha-chandra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="Sneha-chandra's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=Sneha-chandra&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Sneha-chandra's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sneha-chandra&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Sneha Chandra's GitHub Trophies" />
-</p>
-
-## 🛠️ Languages & Tools
-
-### Programming Languages
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt="VB.NET" width="48" height="48" style="margin: 4px;" />
-</p>
-
-### Frontend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
-</p>
-
-### Backend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original.svg" alt=".NET" width="48" height="48" style="margin: 4px;" />
-</p>
-
-### Database
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="MSSQL" width="48" height="48" style="margin: 4px;" />
-</p>
-
-### DevOps, Cloud & Simulation
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/unity/unity-icon.svg" alt="Unity" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/vmware/vmware-icon.svg" alt="VMware" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" width="48" height="48" style="margin: 4px;" />
-</p>
-
-### Tools & Platforms
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/obsproject/obsproject-icon.svg" alt="OBS Studio" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/discordapp/discordapp-icon.svg" alt="Discord" width="48" height="48" style="margin: 4px;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sneha-chandra&show_icons=true&theme=github_dark&hide_border=true&count_private=true&title_color=76B900&icon_color=76B900&text_color=c9d1d9&bg_color=0d1117" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=Sneha-chandra&theme=github-dark-blue&hide_border=true&ring=76B900&fire=76B900&currStreakLabel=76B900" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha-chandra&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha-chandra&layout=compact&theme=github_dark&hide_border=true&title_color=76B900&text_color=c9d1d9&bg_color=0d1117&langs_count=8" width="45%" />
 </p>
 
-## 🔗 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/sneha-chandra" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="LinkedIn"/></a>
-  <a href="mailto:snehachandra042@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Email"/></a>
-  <a href="https://sneha-chandra.me" target="_blank"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Website"/></a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
+---
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
+
+*B.Tech CSE · Amity University 2025 · Previously @ NVIDIA & OHSL · Open to opportunities*
+
+[![LinkedIn](https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sneha-chandra)
+
 </div>
